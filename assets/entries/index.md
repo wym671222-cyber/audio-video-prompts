@@ -2,6 +2,8 @@
 
 整理 · AI战略小咨询（Ross Wang）
 
+- [用人物动作匹配硬切衔接两个场景](./action-match-transition.md)
+- [让镜头穿过人物瞳孔进入新场景](./pupil-transition.md)
 - [雨后街角的冷暖电影感](./rainy-street-video-style.md)
 - [ReelCue 的六种影视配乐写法](./reelcue-film-scoring.md)
 - [高燃混剪配乐｜阶梯加速与低频重击](./reelcue-goransson-rhythmic-escalation.md)
@@ -10,6 +12,8 @@
 - [情感收束配乐｜下行弦乐与挂留](./reelcue-richter-descending-strings.md)
 - [人物独白配乐｜贴耳钢琴与留白](./reelcue-sakamoto-intimate-silence.md)
 - [科幻史诗配乐｜短动机与阶梯叠轨](./reelcue-zimmer-layered-pressure.md)
+- [用变速镜头突出主体的关键动作](./speed-ramp.md)
+- [用焦点分离镜头同时呈现前后景主体](./split-diopter-shot.md)
 - [轻柔的保存成功提示音](./ui-save-confirmation-sound.md)
 - [子弹时间 · Bullet Time](./video-camera-bullet-time.md)
 - [推镜 · Dolly In](./video-camera-dolly-in.md)
