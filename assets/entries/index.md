@@ -3,6 +3,8 @@
 整理 · AI战略小咨询（Ross Wang）
 
 - [用人物动作匹配硬切衔接两个场景](./action-match-transition.md)
+- [用越顶运镜从人物背后揭示前方环境](./overhead-reveal.md)
+- [用钟摆式运镜在两个主体之间往返切换视线](./pendulum-camera.md)
 - [让镜头穿过人物瞳孔进入新场景](./pupil-transition.md)
 - [雨后街角的冷暖电影感](./rainy-street-video-style.md)
 - [ReelCue 的六种影视配乐写法](./reelcue-film-scoring.md)
