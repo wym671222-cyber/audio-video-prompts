@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "name": "声音与影像",
+  "nameEn": "Audio and Video Prompt Library",
+  "description": "按镜头、转场、配乐和音效查找 AI 创作提示词，结合预览学习怎样描述画面与声音。Video prompts, camera movement, sound design and storyboard examples.",
+  "summary": "浏览用于声音、音乐和视频创作的提示词。条目附带作品时，可到详情试听或观看，并复制完整提示词。",
+  "repository": "https://github.com/wym671222-cyber/audio-video-prompts",
+  "homepage": "https://wym671222-cyber.github.io/audio-video-prompts/",
+  "topics": [
+    "video-prompts",
+    "image-to-video",
+    "camera-movement",
+    "storyboard",
+    "sound-design",
+    "audio-prompts",
+    "cinematography",
+    "generative-ai",
+    "prompt-library",
+    "ross-explorations"
+  ],
+  "tasks": [
+    "把镜头语言写进提示词",
+    "为商品设计展示镜头",
+    "给画面寻找声音设计思路"
+  ],
+  "queries": [
+    "图生视频 运镜提示词 首帧与分镜",
+    "音效设计 影视配乐 AI 提示词",
+    "image to video prompts with camera movement previews",
+    "storyboard and sound design prompt examples"
+  ],
+  "entries": [
+    {
+      "path": "index.html",
+      "purpose": "影音提示词浏览与搜索入口"
+    },
+    {
+      "path": "catalog.json",
+      "purpose": "按条目记录分类、场景、提示词和可选预览信息"
+    },
+    {
+      "path": "assets/entries/zhouluobo-shot-02.md",
+      "purpose": "缓慢推镜示例的首帧、运动和来源说明"
+    },
+    {
+      "path": "media/zhouluobo-shot-02/demo.mp4",
+      "purpose": "长廊推镜的五秒预览"
+    }
+  ],
+  "usage": "从 catalog.json 的 category、scenarios、tags 和 summary 筛选镜头或声音，按 id 读取对应 Markdown。仅当 preview 存在时才引用 preview.path 和 preview.type。检查 zhouluobo-shot-02 时，应同时找到「首帧生图」「图生视频」和本地预览文件，返回两段各自的用途并保留来源。",
+  "limitations": "预览用于解释创作效果，部分动画由本站制作。并非所有条目都有媒体样例，实际生成效果受所选工具和输入素材影响。使用素材前请核对各条目的来源与许可。",
+  "catalogue": {
+    "titleEn": "Sound & Video",
+    "summaryEn": "Browse prompts for audio, music, and video production. When a sample is available, listen or watch on the entry page and copy the full prompt."
+  }
+}

@@ -1,0 +1,17 @@
+# 声音与影像 · Audio and Video Prompt Library
+
+> 按镜头、转场、配乐和音效查找 AI 创作提示词，结合预览学习怎样描述画面与声音。Video prompts, camera movement, sound design and storyboard examples.
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/audio-video-prompts/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/index.html) 影音提示词浏览与搜索入口
+- [catalog.json](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/catalog.json) 按条目记录分类、场景、提示词和可选预览信息
+- [assets/entries/zhouluobo-shot-02.md](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/assets/entries/zhouluobo-shot-02.md) 缓慢推镜示例的首帧、运动和来源说明
+- [media/zhouluobo-shot-02/demo.mp4](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/media/zhouluobo-shot-02/demo.mp4) 长廊推镜的五秒预览
