@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/audio-video-prompts/blob/main/project.json)
-- [Live app](https://wym671222-cyber.github.io/audio-video-prompts/)
+- [Project on aiross.wang](https://aiross.wang/projects/prompt-wiki-av)
+- [Live app](https://aiross.wang/apps/prompt-wiki/?view=av)
+- [Example](https://aiross.wang/apps/prompt-wiki/?view=av&entry=zhouluobo-shot-02)
+- [GitHub Pages](https://wym671222-cyber.github.io/audio-video-prompts/)
 
 ## Entry points
 

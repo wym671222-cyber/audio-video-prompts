@@ -5,7 +5,11 @@
   "description": "按镜头、转场、配乐和音效查找 AI 创作提示词，结合预览学习怎样描述画面与声音。Video prompts, camera movement, sound design and storyboard examples.",
   "summary": "浏览用于声音、音乐和视频创作的提示词。条目附带作品时，可到详情试听或观看，并复制完整提示词。",
   "repository": "https://github.com/wym671222-cyber/audio-video-prompts",
-  "homepage": "https://wym671222-cyber.github.io/audio-video-prompts/",
+  "homepage": "https://aiross.wang/apps/prompt-wiki/?view=av",
+  "projectPage": "https://aiross.wang/projects/prompt-wiki-av",
+  "liveDemo": "https://aiross.wang/apps/prompt-wiki/?view=av",
+  "example": "https://aiross.wang/apps/prompt-wiki/?view=av&entry=zhouluobo-shot-02",
+  "githubPages": "https://wym671222-cyber.github.io/audio-video-prompts/",
   "topics": [
     "video-prompts",
     "image-to-video",

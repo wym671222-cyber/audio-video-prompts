@@ -11,7 +11,7 @@ Audio and Video Prompt Library · 按镜头、转场、配乐和音效查找 AI 
 
 ## 入口与定位
 
-[在线项目](https://wym671222-cyber.github.io/audio-video-prompts/)　·　[机器可读清单](project.json)
+[个人主页](https://aiross.wang/projects/prompt-wiki-av)　·　[在线项目](https://aiross.wang/apps/prompt-wiki/?view=av)　·　[示例](https://aiross.wang/apps/prompt-wiki/?view=av&entry=zhouluobo-shot-02)　·　[机器可读清单](project.json)
 
 - [index.html](./index.html)　影音提示词浏览与搜索入口
 - [catalog.json](./catalog.json)　按条目记录分类、场景、提示词和可选预览信息
