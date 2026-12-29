@@ -3,6 +3,9 @@
 整理 · AI战略小咨询（Ross Wang）
 
 - [用人物动作匹配硬切衔接两个场景](./action-match-transition.md)
+- [用轴线跳切从全景逐级切至大特写](./axial-cut.md)
+- [用轴向跳切将大全景逐级切至人物特写](./axial-jump-cut.md)
+- [用物体绑定镜头表现高速运动](./object-mount-shot.md)
 - [用越顶运镜从人物背后揭示前方环境](./overhead-reveal.md)
 - [用钟摆式运镜在两个主体之间往返切换视线](./pendulum-camera.md)
 - [让镜头穿过人物瞳孔进入新场景](./pupil-transition.md)
@@ -14,6 +17,7 @@
 - [情感收束配乐｜下行弦乐与挂留](./reelcue-richter-descending-strings.md)
 - [人物独白配乐｜贴耳钢琴与留白](./reelcue-sakamoto-intimate-silence.md)
 - [科幻史诗配乐｜短动机与阶梯叠轨](./reelcue-zimmer-layered-pressure.md)
+- [用一镜到底穿越建筑实现空间转场](./spatial-transition.md)
 - [用变速镜头突出主体的关键动作](./speed-ramp.md)
 - [用焦点分离镜头同时呈现前后景主体](./split-diopter-shot.md)
 - [轻柔的保存成功提示音](./ui-save-confirmation-sound.md)
