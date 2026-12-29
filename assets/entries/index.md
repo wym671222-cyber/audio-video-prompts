@@ -7,6 +7,8 @@
 - [用轴向跳切将大全景逐级切至人物特写](./axial-jump-cut.md)
 - [用物体绑定镜头表现高速运动](./object-mount-shot.md)
 - [用越顶运镜从人物背后揭示前方环境](./overhead-reveal.md)
+- [追越镜头：加速超越运动主体并揭示前方事件](./overtaking-shot.md)
+- [视差镜头：横向移动摄影机并反向摇摄突出主体](./parallax-shot.md)
 - [用钟摆式运镜在两个主体之间往返切换视线](./pendulum-camera.md)
 - [让镜头穿过人物瞳孔进入新场景](./pupil-transition.md)
 - [雨后街角的冷暖电影感](./rainy-street-video-style.md)
