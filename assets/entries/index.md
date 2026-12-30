@@ -123,6 +123,7 @@
 - [固定窗框位置只让人物展开信件](./directing-example-48.md)
 - [等末班车尾灯消失后再放下手](./directing-example-50.md)
 - [半圈弧绕：从人物左后方绕到正脸胸像](./half-arc-orbit.md)
+- [设置视频4K渲染并控制画面细节](./high-detail-4k-render.md)
 - [用希区柯克式下降推进长镜头从超大全景聚焦关键物品](./hitchcock-descending-push-in.md)
 - [横移镜头在镜中揭示线索](./mirror-clue-lateral-tracking.md)
 - [手持跟拍夜市人潮中的逃离者](./night-market-step-print.md)
